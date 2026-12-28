@@ -1,83 +1,91 @@
 /* about.css */
 
-/* Layout – stejný přístup jako kubazmedlova.cz */
+.section--top {
+  padding-top: calc(var(--nav-h) + 2rem);
+}
+
 .about__layout {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4rem;
-  margin-top: var(--section-space);
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  gap: clamp(2rem, 4vw, 6rem);
+  align-items: center;
 }
 
-/* Foto – fixní šířka, při nedostatku místa padne pod text */
-.about__left {
-  flex: 2 1 340px;
-  max-width: 600px;
-}
-
-@media (max-width: 1100px) {
-  .about__left {
-    max-width: 100%;
-    flex: 1 1 100%;
-  }
-  .about__text {
-    flex: 1 1 100%;
-  }
+.about__media {
+  position: relative;
 }
 
 .about__media img {
   width: 100%;
-  height: auto;
-  display: block;
+  max-height: 84vh;
   object-fit: cover;
-  object-position: center 15%;
-  aspect-ratio: 3 / 4;
+  object-position: center 40%;
 }
 
-/* Text – roztáhne se na zbytek */
-.about__text {
-  flex: 1 1 400px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding-top: 0.25rem;
+/* Skrytý vstup do Photography – klikací plocha přes brýle */
+.about__glasses {
+  position: absolute;
+  left: 23%;
+  top: 38%;
+  width: 34%;
+  height: 13%;
 }
 
-.about__text a,
+.about__text h1 {
+  font-size: clamp(2.2rem, 5vw, 7rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  margin-bottom: clamp(1.5rem, 2.5vw, 3.5rem);
+}
+
+.about__text p {
+  max-width: 58ch;
+  font-size: clamp(1rem, 1.05vw, 1.6rem);
+  line-height: 1.6;
+}
+
+.about__text .about__lead {
+  max-width: 44ch;
+  color: var(--text);
+  font-size: clamp(1.2rem, 1.5vw, 2.2rem);
+  line-height: 1.4;
+}
+
 .about__text p a {
-  color: #fffffa;
+  color: var(--text);
   text-decoration: underline;
   text-decoration-color: var(--border);
   text-underline-offset: 3px;
   transition: color 0.2s;
 }
 
-.about__text a:hover,
-.about__text p a:hover { color: #999999; }
+.about__text p a:hover {
+  color: var(--text-dim);
+}
 
-/* Socials – pod layoutem, na střed */
 .about__socials {
   display: flex;
-  flex-direction: row;
   flex-wrap: wrap;
   gap: 2rem;
-  margin-top: var(--section-space);
-  justify-content: center;
+  margin-top: clamp(1.5rem, 2.5vw, 3.5rem);
 }
 
 .about__socials a {
+  color: var(--text);
   font-size: clamp(1rem, 1.2vw, 1.2rem);
   font-weight: 500;
-  color: var(--text);
-  text-decoration: none;
 }
 
 .about__socials a:hover {
   opacity: 0.6;
 }
 
-/* Mobil – foto na plnou šířku */
-@media (max-width: 600px) {
-  .about__left {
-    max-width: 100%;
+@media (max-width: 990px) {
+  .about__layout {
+    grid-template-columns: 1fr;
+  }
+  .about__media img {
+    max-height: none;
   }
 }

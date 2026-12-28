@@ -118,234 +118,140 @@
     <main id="content">
       <section class="section--top" aria-labelledby="selected-heading">
         <div class="container">
-          <div class="intro">
-            <h1 id="selected-heading">Selected Projects</h1>
-            <p>
-              A series of selected projects in detail - on the left you can see
-              the creative process captured in GIFs, showing the scene from
-              basic blockout through composition, lighting, colours and
-              textures, all the way to the final result. On the right is the
-              finished render, which you can zoom into. On mobile, the GIF is
-              shown first, followed by the final render.
-            </p>
+          <h1 id="selected-heading">Selected Projects</h1>
+
+          <!--
+            NOVÝ PROJEKT: zkopíruj poslední blok <article class="project"> a uprav:
+            název v <h2>, data-video, popisek, aria-label, img src + alt + width + height.
+            Všechny rendery se zobrazí ve stejném poměru 7 : 10, ořez dělá CSS a zoom
+            ukáže celý render. Výřez posuneš přes style="--pos: 50% 30%" na <article>
+            (vodorovně svisle, výchozí je střed).
+          -->
+          <div class="projects">
+            <article class="project" style="--pos: 14% 50%">
+              <div class="project__head">
+                <h2>Hospital Hall</h2>
+                <button
+                  class="project__process"
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Process of Hospital Hall"
+                  data-video="assets/img/hospital_hall_gif.mp4"
+                >
+                  [Process]
+                </button>
+              </div>
+              <p class="project__story">Inspired by the Vinohrady hospital in Prague.</p>
+              <figure class="project__frame">
+                <button
+                  class="project__zoom"
+                  type="button"
+                  aria-label="Zoom the Hospital Hall render"
+                >
+                  <img
+                    src="assets/img/hospital_hall.webp"
+                    alt="Hospital Hall – 3D render"
+                    width="6400"
+                    height="8000"
+                    fetchpriority="high"
+                  />
+                </button>
+              </figure>
+            </article>
+
+            <article class="project">
+              <div class="project__head">
+                <h2>Night Store</h2>
+                <button
+                  class="project__process"
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Process of Night Store"
+                  data-video="assets/img/night_store_gif.mp4"
+                >
+                  [Process]
+                </button>
+              </div>
+              <p class="project__story">A late-night shop in Budapest, reimagined as a music shop.</p>
+              <figure class="project__frame">
+                <button
+                  class="project__zoom"
+                  type="button"
+                  aria-label="Zoom the Night Store render"
+                >
+                  <img
+                    src="assets/img/night_store.webp"
+                    alt="Night Store – 3D render"
+                    width="3500"
+                    height="5000"
+                    loading="lazy"
+                  />
+                </button>
+              </figure>
+            </article>
+
+            <article class="project">
+              <div class="project__head">
+                <h2>Depression</h2>
+                <button
+                  class="project__process"
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Process of Depression"
+                  data-video="assets/img/depression_gif.mp4"
+                >
+                  [Process]
+                </button>
+              </div>
+              <p class="project__story">My old route to a Muay Thai gym on the outskirts of Prague.</p>
+              <figure class="project__frame">
+                <button
+                  class="project__zoom"
+                  type="button"
+                  aria-label="Zoom the Depression render"
+                >
+                  <img
+                    src="assets/img/depression.webp"
+                    alt="Depression – 3D render"
+                    width="3500"
+                    height="5000"
+                    loading="lazy"
+                  />
+                </button>
+              </figure>
+            </article>
+
+            <article class="project">
+              <div class="project__head">
+                <h2>Filthy Bathroom</h2>
+                <button
+                  class="project__process"
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Process of Filthy Bathroom"
+                  data-video="assets/img/filthy_gif.mp4"
+                >
+                  [Process]
+                </button>
+              </div>
+              <p class="project__story">What flat-hunting in Prague really looked like.</p>
+              <figure class="project__frame">
+                <button
+                  class="project__zoom"
+                  type="button"
+                  aria-label="Zoom the Filthy Bathroom render"
+                >
+                  <img
+                    src="assets/img/filthy_bathroom.webp"
+                    alt="Filthy Bathroom – 3D render"
+                    width="4620"
+                    height="6037"
+                    loading="lazy"
+                  />
+                </button>
+              </figure>
+            </article>
           </div>
-
-          <!-- PROJECT 1 -->
-          <article class="project">
-            <div class="project-intro">
-              <h2>Hospital Hall</h2>
-              <details class="project-desc">
-                <summary></summary>
-                <p>
-                  A hospital hall inspired by the Vinohrady hospital in Prague.
-                </p>
-                <p>
-                  Hospitals are usually places most people would rather avoid -
-                  but they can also be a place of last hope.
-                </p>
-                <p>
-                  As always, I was drawn to a worn, outdated space that has
-                  clearly been used to its absolute limit. I liked the story
-                  told by the scratched entrance doors to the women's toilets -
-                  probably worn down by wheelchairs, or maybe simply because
-                  women are usually the ones taking care of children.
-                </p>
-                <p>
-                  The space itself is bleak and empty, so I wanted to balance it
-                  with a little bit of hope - sunlight hitting the empty space,
-                  suggesting things might still turn out fine.
-                </p>
-                <p>
-                  The biggest challenge was the linoleum floor. At one point I
-                  actually wanted to replace it with something simpler to make
-                  my life easier - you can still see that different floor in the
-                  early stage of the GIF. But in the end I decided to stay
-                  faithful to the reference and go back to the lino. Faking that
-                  texture through noise channels and finding the right balance
-                  of reflection, dirt, smudges and darker areas around the
-                  corners was really difficult, but in the end I'm happy with
-                  how it turned out.
-                </p>
-                <p>
-                  Texturing was easily my favourite part of this project and
-                  once again, I modelled almost everything in the scene from
-                  scratch myself, apart from a few things.
-                </p>
-                <p>Created in Blender Octane and Photoshop.</p>
-              </details>
-            </div>
-            <div class="project__media">
-              <figure class="project__gif">
-                <video autoplay loop muted playsinline>
-                  <source
-                    src="assets/img/hospital_hall_gif.mp4"
-                    type="video/mp4"
-                  />
-                </video>
-              </figure>
-              <figure class="project__image">
-                <img
-                  src="assets/img/hospital_hall.webp"
-                  alt="Hospital Hall – 3D render"
-                  width="1200"
-                  height="1600"
-                  loading="lazy"
-                />
-              </figure>
-            </div>
-          </article>
-
-          <!-- PROJECT 2 -->
-          <article class="project">
-            <div class="project-intro">
-              <h2>Night Store</h2>
-              <details class="project-desc">
-                <summary></summary>
-                <p>
-                  A scene inspired by a late-night walk during my trip to
-                  Budapest.
-                </p>
-                <p>
-                  I remember walking through the city on a warm night and
-                  noticing a small shop that was still open, glowing into the
-                  empty street. It was actually just a regular convenience
-                  store, but I reimagined it as a music shop because visually it
-                  felt more interesting and gave me more room to play with the
-                  atmosphere.
-                </p>
-                <p>
-                  I focused heavily on surface detail - especially the wall. Old
-                  marks from removed objects, dirt leaks from water damage,
-                  broken plaster where something used to be mounted - that was
-                  one of the hardest parts to get right.
-                </p>
-                <p>
-                  This piece was rendered in Octane, and it really helped me
-                  push the look closer to what I originally imagined. I also had
-                  a lot of fun working on the AC units - surprisingly one of my
-                  favorite parts to texture.
-                </p>
-                <p>Everything was created in Blender and Photoshop.</p>
-              </details>
-            </div>
-            <div class="project__media">
-              <figure class="project__gif">
-                <video autoplay loop muted playsinline>
-                  <source
-                    src="assets/img/night_store_gif.mp4"
-                    type="video/mp4"
-                  />
-                </video>
-              </figure>
-              <figure class="project__image">
-                <img
-                  src="assets/img/night_store.webp"
-                  alt="Night Store – 3D render"
-                  width="1200"
-                  height="1600"
-                  loading="lazy"
-                />
-              </figure>
-            </div>
-          </article>
-
-          <!-- PROJECT 3 -->
-          <article class="project">
-            <div class="project-intro">
-              <h2>Depression</h2>
-              <details class="project-desc">
-                <summary></summary>
-                <p>
-                  Created along the route I used to take to a Muay Thai gym on
-                  the outskirts of Prague.
-                </p>
-                <p>
-                  Getting there was exhausting - after work, carrying a bag,
-                  taking two buses, spending almost an hour just to reach a
-                  place on the edge of the city. The area didn't feel safe, and
-                  it had this heavy atmosphere - rows of identical high-rise
-                  buildings, dull colors, a sense of neglect and poverty.
-                </p>
-                <p>
-                  It all felt uncomfortable and mentally draining, which is
-                  exactly what I tried to capture in this scene.
-                </p>
-                <p>
-                  The only contrast is the sky - a small sense of space and
-                  escape. For me, it represents at least some kind of hope in an
-                  otherwise suffocating environment.
-                </p>
-                <p>
-                  And honestly - I'm just glad I don't have to do that trip
-                  anymore.
-                </p>
-              </details>
-            </div>
-            <div class="project__media">
-              <figure class="project__gif">
-                <video autoplay loop muted playsinline>
-                  <source
-                    src="assets/img/depression_gif.mp4"
-                    type="video/mp4"
-                  />
-                </video>
-              </figure>
-              <figure class="project__image">
-                <img
-                  src="assets/img/depression.webp"
-                  alt="Depression – 3D render"
-                  width="1200"
-                  height="1600"
-                  loading="lazy"
-                />
-              </figure>
-            </div>
-          </article>
-
-          <!-- PROJECT 4 -->
-          <article class="project">
-            <div class="project-intro">
-              <h2>Filthy Bathroom</h2>
-              <details class="project-desc">
-                <summary></summary>
-                <p>
-                  Before moving to Prague I was flat-hunting, and some of the
-                  places I saw were unbelievably bad.
-                </p>
-                <p>
-                  Dirty, moldy, poorly designed - things that made no sense at
-                  all, like having a boiler right above your head in the
-                  bathtub. Some apartments looked like time had completely
-                  stopped there 60 years ago, yet they were still being rented
-                  out for real money.
-                </p>
-                <p>This scene captures that exact feeling.</p>
-                <p>
-                  I spent a lot of time on textures - especially the sink, the
-                  fabric simulation of towels and cloth under it, and small
-                  messy details. One of the more unexpected challenges was
-                  actually the toilet paper stacks and getting their layering to
-                  feel believable.
-                </p>
-              </details>
-            </div>
-            <div class="project__media">
-              <figure class="project__gif">
-                <video autoplay loop muted playsinline>
-                  <source src="assets/img/filthy_gif.mp4" type="video/mp4" />
-                </video>
-              </figure>
-              <figure class="project__image">
-                <img
-                  src="assets/img/filthy_bathroom.webp"
-                  alt="Filthy Bathroom – 3D render"
-                  width="1200"
-                  height="1600"
-                  loading="lazy"
-                />
-              </figure>
-            </div>
-          </article>
         </div>
       </section>
 
