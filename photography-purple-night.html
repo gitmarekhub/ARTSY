@@ -15,10 +15,10 @@
       content="Purple Night – photography by Jakub Marek. Brno - Czechia / 2019."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://kubazmedlova.com/photography-purple-night" />
+    <meta property="og:url" content="https://www.kubazmedlova.com/photography-purple-night" />
     <meta
       property="og:image"
-      content="https://kubazmedlova.com/assets/img/og_cover.webp"
+      content="https://www.kubazmedlova.com/assets/img/og_cover.webp"
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -26,18 +26,16 @@
     <meta name="twitter:title" content="Purple Night – Jakub Marek" />
     <meta
       name="twitter:image"
-      content="https://kubazmedlova.com/assets/img/og_cover.webp"
+      content="https://www.kubazmedlova.com/assets/img/og_cover.webp"
     />
-    <link rel="canonical" href="https://kubazmedlova.com/photography-purple-night" />
+    <link rel="canonical" href="https://www.kubazmedlova.com/photography-purple-night" />
     <link rel="icon" type="image/png" href="assets/img/icon.png" />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/default-skin/default-skin.min.css"
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400..800&display=swap"
     />
     <link rel="stylesheet" href="assets/css/main.css" />
     <link rel="stylesheet" href="assets/css/photography.css" />
@@ -46,17 +44,18 @@
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "name": "Purple Night",
-        "url": "https://kubazmedlova.com/photography-purple-night",
+        "url": "https://www.kubazmedlova.com/photography-purple-night",
         "author": {
           "@type": "Person",
           "name": "Jakub Marek",
-          "url": "https://kubazmedlova.com"
+          "url": "https://www.kubazmedlova.com"
         }
       }
     </script>
     <title>Purple Night – Jakub Marek</title>
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header id="site-header">
       <div class="header-inner">
         <a href="home.html" class="nav__logo">KUBAZMEDLOVA</a>
@@ -68,6 +67,7 @@
         </nav>
         <button
           class="hamburger"
+          type="button"
           aria-label="Open menu"
           aria-controls="mobile-menu"
           aria-expanded="false"
@@ -92,7 +92,7 @@
       aria-label="Mobile navigation"
       aria-hidden="true"
     >
-      <button class="nav-mobile__close" aria-label="Close menu">
+      <button class="nav-mobile__close" type="button" aria-label="Close menu">
         <svg
           xmlns="http://www.w3.org/2000/svg"
           width="24"
@@ -121,76 +121,125 @@
           <a class="back" href="photography.html">[Back to photography]</a>
           <h1 id="photo-heading">Purple Night</h1>
           <p class="photo-sub">Brno - Czechia / 2019</p>
-          <div class="photos">
+          <div class="photos" data-lightbox>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 1200 / 1800">
-                <img
-                  src="assets/img/photography/purple-night-01.webp"
-                  alt="Purple Night, photo 1"
-                  width="1200"
-                  height="1800"
-                  fetchpriority="high"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 1200 / 1800">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-01.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-01.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/purple-night-01.webp"
+                    alt="Purple Night, photo 1"
+                    width="1200"
+                    height="1800"
+                    fetchpriority="high"
+                  />
+                </picture>
               </button>
-              <button class="photos__zoom" type="button" style="--r: 1200 / 1800">
-                <img
-                  src="assets/img/photography/purple-night-02.webp"
-                  alt="Purple Night, photo 2"
-                  width="1200"
-                  height="1800"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 1200 / 1800">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-02.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-02.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/purple-night-02.webp"
+                    alt="Purple Night, photo 2"
+                    width="1200"
+                    height="1800"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1365">
-                <img
-                  src="assets/img/photography/purple-night-03.webp"
-                  alt="Purple Night, photo 3"
-                  width="2048"
-                  height="1365"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1365">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-03.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-03.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/purple-night-03.webp"
+                    alt="Purple Night, photo 3"
+                    width="2048"
+                    height="1365"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 1200 / 1800">
-                <img
-                  src="assets/img/photography/purple-night-04.webp"
-                  alt="Purple Night, photo 4"
-                  width="1200"
-                  height="1800"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 1200 / 1800">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-04.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-04.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/purple-night-04.webp"
+                    alt="Purple Night, photo 4"
+                    width="1200"
+                    height="1800"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
-              <button class="photos__zoom" type="button" style="--r: 1200 / 1800">
-                <img
-                  src="assets/img/photography/purple-night-05.webp"
-                  alt="Purple Night, photo 5"
-                  width="1200"
-                  height="1800"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 1200 / 1800">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-05.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-05.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/purple-night-05.webp"
+                    alt="Purple Night, photo 5"
+                    width="1200"
+                    height="1800"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/purple-night-06.webp"
-                  alt="Purple Night, photo 6"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-06.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-06.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/purple-night-06.webp"
+                    alt="Purple Night, photo 6"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
-              <button class="photos__zoom" type="button" style="--r: 1200 / 1800">
-                <img
-                  src="assets/img/photography/purple-night-07.webp"
-                  alt="Purple Night, photo 7"
-                  width="1200"
-                  height="1800"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 1200 / 1800">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-07.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-07.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/purple-night-07.webp"
+                    alt="Purple Night, photo 7"
+                    width="1200"
+                    height="1800"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
           </div>
@@ -198,70 +247,15 @@
       </section>
     </main>
 
-    <footer role="contentinfo">
+    <footer>
       <div class="container">
         <small>All Rights Reserved &copy; 2026 By – kubazmedlova</small>
       </div>
     </footer>
 
-    <!-- PhotoSwipe DOM -->
-    <div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
-      <div class="pswp__bg"></div>
-      <div class="pswp__scroll-wrap">
-        <div class="pswp__container">
-          <div class="pswp__item"></div>
-          <div class="pswp__item"></div>
-          <div class="pswp__item"></div>
-        </div>
-        <div class="pswp__ui pswp__ui--hidden">
-          <div class="pswp__top-bar">
-            <div class="pswp__counter"></div>
-            <button
-              class="pswp__button pswp__button--close"
-              title="Close (Esc)"
-            ></button>
-            <button
-              class="pswp__button pswp__button--zoom"
-              title="Zoom in/out"
-            ></button>
-            <div class="pswp__preloader">
-              <div class="pswp__preloader__icn">
-                <div class="pswp__preloader__cut">
-                  <div class="pswp__preloader__donut"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div
-            class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap"
-          >
-            <div class="pswp__share-tooltip"></div>
-          </div>
-          <button
-            class="pswp__button pswp__button--arrow--left"
-            title="Previous"
-          ></button>
-          <button
-            class="pswp__button pswp__button--arrow--right"
-            title="Next"
-          ></button>
-          <div class="pswp__caption">
-            <div class="pswp__caption__center"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe.min.js"
-      defer
-    ></script>
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe-ui-default.min.js"
-      defer
-    ></script>
+    <script src="assets/js/images.js" defer></script>
     <script src="assets/js/header.js" defer></script>
     <script src="assets/js/navigation.js" defer></script>
-    <script src="assets/js/photography.js" defer></script>
+    <script src="assets/js/lightbox.js" defer></script>
   </body>
 </html>

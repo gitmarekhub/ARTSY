@@ -15,10 +15,10 @@
       content="3D artist. Who I am and how I approach my work."
     />
     <meta property="og:type" content="profile" />
-    <meta property="og:url" content="https://kubazmedlova.com/about" />
+    <meta property="og:url" content="https://www.kubazmedlova.com/about" />
     <meta
       property="og:image"
-      content="https://kubazmedlova.com/assets/img/og_cover.webp"
+      content="https://www.kubazmedlova.com/assets/img/og_cover.webp"
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -28,11 +28,17 @@
     <meta name="twitter:title" content="About – Jakub Marek" />
     <meta
       name="twitter:image"
-      content="https://kubazmedlova.com/assets/img/og_cover.webp"
+      content="https://www.kubazmedlova.com/assets/img/og_cover.webp"
     />
-    <link rel="canonical" href="https://kubazmedlova.com/about" />
+    <link rel="canonical" href="https://www.kubazmedlova.com/about" />
     <link rel="icon" type="image/png" href="assets/img/icon.png" />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400..800&display=swap"
+    />
     <link rel="stylesheet" href="assets/css/main.css" />
     <link rel="stylesheet" href="assets/css/about.css" />
     <script type="application/ld+json">
@@ -40,18 +46,19 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Jakub Marek",
-        "url": "https://kubazmedlova.com",
+        "url": "https://www.kubazmedlova.com",
         "jobTitle": "3D Artist",
         "description": "3D artist. I make ugly things look beautiful.",
         "sameAs": [
           "https://www.instagram.com/kubazmedlova",
-          "https://kubazmedlova.com"
+          "https://jakubmarek57.artstation.com"
         ]
       }
     </script>
     <title>About – Jakub Marek</title>
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header id="site-header">
       <div class="header-inner">
         <a href="home.html" class="nav__logo">KUBAZMEDLOVA</a>
@@ -63,6 +70,7 @@
         </nav>
         <button
           class="hamburger"
+          type="button"
           aria-label="Open menu"
           aria-controls="mobile-menu"
           aria-expanded="false"
@@ -87,7 +95,7 @@
       aria-label="Mobile navigation"
       aria-hidden="true"
     >
-      <button class="nav-mobile__close" aria-label="Close menu">
+      <button class="nav-mobile__close" type="button" aria-label="Close menu">
         <svg
           xmlns="http://www.w3.org/2000/svg"
           width="24"
@@ -115,7 +123,14 @@
         <div class="container">
           <div class="about__layout">
             <div class="about__media">
-              <img src="assets/img/me.webp" alt="Jakub Marek" width="1696" height="2168" />
+              <picture>
+                <source
+                  media="(max-width: 768px)"
+                  sizes="80vw"
+                  srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fme.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fme.webp&amp;w=1080&amp;q=75 1080w"
+                />
+                <img src="assets/img/me.webp" alt="Jakub Marek" width="1696" height="2168" fetchpriority="high" />
+              </picture>
               <a class="about__glasses" href="photography.html" aria-label="Photography"></a>
             </div>
             <div class="about__text">
@@ -123,6 +138,7 @@
               <p class="about__lead">Used objects, worn surfaces, places that feel like they've been through something. Communist-era Czech architecture is a big source of inspiration.</p>
               <p>I got into 3D in May 2023 and have been doing it every day since. No AI, no shortcuts. I make around 90% of what you see in my scenes myself.</p>
               <p>Before that I spent four years in IT. Today I also do client work through <a href="https://kubazmedlova.cz" target="_blank" rel="noopener">kubazmedlova.cz</a>, where everything is clean and polished. This site is the opposite.</p>
+              <p>Want the full story behind a piece, more of the process and complete videos? Have a look at my <a href="https://jakubmarek57.artstation.com/" target="_blank" rel="noopener">ArtStation</a>.</p>
               <p>Outside of work: my amazing wife, our black cat, burgers and Muay Thai.</p>
           <div class="about__socials">
             <a
@@ -153,12 +169,13 @@
       </section>
     </main>
 
-    <footer role="contentinfo">
+    <footer>
       <div class="container">
         <small>All Rights Reserved &copy; 2026 By – kubazmedlova</small>
       </div>
     </footer>
 
+    <script src="assets/js/images.js" defer></script>
     <script src="assets/js/header.js" defer></script>
     <script src="assets/js/navigation.js" defer></script>
   </body>

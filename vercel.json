@@ -2,5 +2,12 @@
   "cleanUrls": true,
   "rewrites": [
     { "source": "/", "destination": "/home" }
-  ]
+  ],
+  "images": {
+    "sizes": [640, 1080, 2560],
+    "qualities": [75, 90],
+    "formats": ["image/webp"],
+    "minimumCacheTTL": 2678400,
+    "localPatterns": [{ "pathname": "^/assets/img/.*$", "search": "" }]
+  }
 }

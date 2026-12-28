@@ -8,7 +8,7 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(3rem, 4vw, 6rem) 1rem;
-  margin-top: 2rem;
+  margin-top: clamp(3.5rem, 5vw, 7rem);
 }
 
 .project {
@@ -22,17 +22,6 @@
   margin: auto 0 0;
   overflow: hidden;
   aspect-ratio: 7 / 10;
-}
-
-.project__zoom {
-  display: block;
-  width: 100%;
-  height: 100%;
-  cursor: zoom-in;
-}
-
-.project__zoom:focus-visible {
-  outline-offset: -4px;
 }
 
 .project__frame img,
@@ -113,64 +102,24 @@
 
 @media (prefers-reduced-motion: reduce) {
   .project__frame img,
-  .project__frame video {
+  .project__frame video,
+  .thumb-grid__item img {
     transition: none;
   }
 }
 
-/* ---- All projects grid ---- */
-
-.all-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.5rem;
-  width: 100%;
-  margin-top: 2rem;
+/* ---- All projects grid (základ je v main.css) ---- */
+.thumb-grid {
+  margin-top: clamp(3.5rem, 5vw, 7rem);
   margin-bottom: var(--section-space);
 }
 
-.all-grid__item {
-  margin: 0;
-  overflow: hidden;
-  aspect-ratio: 3 / 4;
-}
-
-.all-grid__item img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  cursor: zoom-in;
+.thumb-grid__item img {
   transition: transform 0.5s var(--ease);
 }
 
-.all-grid__item:hover img {
+.thumb-grid__item:hover img {
   transform: scale(1.03);
-}
-
-@media (max-width: 768px) {
-  .all-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 480px) {
-  .all-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-/* ---- PhotoSwipe – schovat caption ---- */
-.pswp__caption {
-  display: none !important;
-}
-
-/* ---- PhotoSwipe mobile override ---- */
-@media (max-width: 768px) {
-  .pswp__button--arrow--left,
-  .pswp__button--arrow--right {
-    display: none !important;
-  }
 }
 
 /* Reduce gap between selected projects and all projects */

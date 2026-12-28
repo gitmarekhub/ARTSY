@@ -15,10 +15,10 @@
       content="Greece - Santorini – photography by Jakub Marek. 2nd parkour trip / 2017."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://kubazmedlova.com/photography-santorini" />
+    <meta property="og:url" content="https://www.kubazmedlova.com/photography-santorini" />
     <meta
       property="og:image"
-      content="https://kubazmedlova.com/assets/img/og_cover.webp"
+      content="https://www.kubazmedlova.com/assets/img/og_cover.webp"
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -26,18 +26,16 @@
     <meta name="twitter:title" content="Greece - Santorini – Jakub Marek" />
     <meta
       name="twitter:image"
-      content="https://kubazmedlova.com/assets/img/og_cover.webp"
+      content="https://www.kubazmedlova.com/assets/img/og_cover.webp"
     />
-    <link rel="canonical" href="https://kubazmedlova.com/photography-santorini" />
+    <link rel="canonical" href="https://www.kubazmedlova.com/photography-santorini" />
     <link rel="icon" type="image/png" href="assets/img/icon.png" />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/default-skin/default-skin.min.css"
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400..800&display=swap"
     />
     <link rel="stylesheet" href="assets/css/main.css" />
     <link rel="stylesheet" href="assets/css/photography.css" />
@@ -46,17 +44,18 @@
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "name": "Greece - Santorini",
-        "url": "https://kubazmedlova.com/photography-santorini",
+        "url": "https://www.kubazmedlova.com/photography-santorini",
         "author": {
           "@type": "Person",
           "name": "Jakub Marek",
-          "url": "https://kubazmedlova.com"
+          "url": "https://www.kubazmedlova.com"
         }
       }
     </script>
     <title>Greece - Santorini – Jakub Marek</title>
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header id="site-header">
       <div class="header-inner">
         <a href="home.html" class="nav__logo">KUBAZMEDLOVA</a>
@@ -68,6 +67,7 @@
         </nav>
         <button
           class="hamburger"
+          type="button"
           aria-label="Open menu"
           aria-controls="mobile-menu"
           aria-expanded="false"
@@ -92,7 +92,7 @@
       aria-label="Mobile navigation"
       aria-hidden="true"
     >
-      <button class="nav-mobile__close" aria-label="Close menu">
+      <button class="nav-mobile__close" type="button" aria-label="Close menu">
         <svg
           xmlns="http://www.w3.org/2000/svg"
           width="24"
@@ -122,302 +122,491 @@
           <h1 id="photo-heading">Greece - Santorini</h1>
           <p class="photo-sub">2nd parkour trip / 2017</p>
           <p class="photo-sub"><a href="https://www.c-heads.com/2017/06/25/travelling-with-friends-in-greece-santorini/" target="_blank" rel="noopener">Published by C-Heads Magazine</a></p>
-          <div class="photos">
+          <div class="photos" data-lightbox>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-01.webp"
-                  alt="Greece - Santorini, photo 1"
-                  width="2048"
-                  height="1152"
-                  fetchpriority="high"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-01.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-01.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-01.webp"
+                    alt="Greece - Santorini, photo 1"
+                    width="2048"
+                    height="1152"
+                    fetchpriority="high"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-02.webp"
-                  alt="Greece - Santorini, photo 2"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-02.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-02.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-02.webp"
+                    alt="Greece - Santorini, photo 2"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-03.webp"
-                  alt="Greece - Santorini, photo 3"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-03.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-03.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-03.webp"
+                    alt="Greece - Santorini, photo 3"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-04.webp"
-                  alt="Greece - Santorini, photo 4"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-04.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-04.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-04.webp"
+                    alt="Greece - Santorini, photo 4"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-05.webp"
-                  alt="Greece - Santorini, photo 5"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-05.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-05.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-05.webp"
+                    alt="Greece - Santorini, photo 5"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-06.webp"
-                  alt="Greece - Santorini, photo 6"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-06.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-06.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-06.webp"
+                    alt="Greece - Santorini, photo 6"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-07.webp"
-                  alt="Greece - Santorini, photo 7"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-07.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-07.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-07.webp"
+                    alt="Greece - Santorini, photo 7"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-08.webp"
-                  alt="Greece - Santorini, photo 8"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-08.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-08.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-08.webp"
+                    alt="Greece - Santorini, photo 8"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-09.webp"
-                  alt="Greece - Santorini, photo 9"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-09.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-09.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-09.webp"
+                    alt="Greece - Santorini, photo 9"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-10.webp"
-                  alt="Greece - Santorini, photo 10"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-10.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-10.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-10.webp"
+                    alt="Greece - Santorini, photo 10"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-11.webp"
-                  alt="Greece - Santorini, photo 11"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-11.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-11.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-11.webp"
+                    alt="Greece - Santorini, photo 11"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-12.webp"
-                  alt="Greece - Santorini, photo 12"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-12.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-12.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-12.webp"
+                    alt="Greece - Santorini, photo 12"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-13.webp"
-                  alt="Greece - Santorini, photo 13"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-13.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-13.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-13.webp"
+                    alt="Greece - Santorini, photo 13"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-14.webp"
-                  alt="Greece - Santorini, photo 14"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-14.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-14.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-14.webp"
+                    alt="Greece - Santorini, photo 14"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-15.webp"
-                  alt="Greece - Santorini, photo 15"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-15.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-15.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-15.webp"
+                    alt="Greece - Santorini, photo 15"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-16.webp"
-                  alt="Greece - Santorini, photo 16"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-16.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-16.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-16.webp"
+                    alt="Greece - Santorini, photo 16"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-17.webp"
-                  alt="Greece - Santorini, photo 17"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-17.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-17.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-17.webp"
+                    alt="Greece - Santorini, photo 17"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-18.webp"
-                  alt="Greece - Santorini, photo 18"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-18.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-18.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-18.webp"
+                    alt="Greece - Santorini, photo 18"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-19.webp"
-                  alt="Greece - Santorini, photo 19"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-19.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-19.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-19.webp"
+                    alt="Greece - Santorini, photo 19"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-20.webp"
-                  alt="Greece - Santorini, photo 20"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-20.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-20.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-20.webp"
+                    alt="Greece - Santorini, photo 20"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-21.webp"
-                  alt="Greece - Santorini, photo 21"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-21.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-21.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-21.webp"
+                    alt="Greece - Santorini, photo 21"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1356">
-                <img
-                  src="assets/img/photography/santorini-22.webp"
-                  alt="Greece - Santorini, photo 22"
-                  width="2048"
-                  height="1356"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1356">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-22.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-22.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-22.webp"
+                    alt="Greece - Santorini, photo 22"
+                    width="2048"
+                    height="1356"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-23.webp"
-                  alt="Greece - Santorini, photo 23"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-23.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-23.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-23.webp"
+                    alt="Greece - Santorini, photo 23"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-24.webp"
-                  alt="Greece - Santorini, photo 24"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-24.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-24.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-24.webp"
+                    alt="Greece - Santorini, photo 24"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-25.webp"
-                  alt="Greece - Santorini, photo 25"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-25.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-25.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-25.webp"
+                    alt="Greece - Santorini, photo 25"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-26.webp"
-                  alt="Greece - Santorini, photo 26"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-26.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-26.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-26.webp"
+                    alt="Greece - Santorini, photo 26"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
             <div class="photos__row">
-              <button class="photos__zoom" type="button" style="--r: 2048 / 1152">
-                <img
-                  src="assets/img/photography/santorini-27.webp"
-                  alt="Greece - Santorini, photo 27"
-                  width="2048"
-                  height="1152"
-                  loading="lazy"
-                />
+              <button class="zoom photos__zoom" type="button" style="--r: 2048 / 1152">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-27.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-27.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    src="assets/img/photography/santorini-27.webp"
+                    alt="Greece - Santorini, photo 27"
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
               </button>
             </div>
           </div>
@@ -425,70 +614,15 @@
       </section>
     </main>
 
-    <footer role="contentinfo">
+    <footer>
       <div class="container">
         <small>All Rights Reserved &copy; 2026 By – kubazmedlova</small>
       </div>
     </footer>
 
-    <!-- PhotoSwipe DOM -->
-    <div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
-      <div class="pswp__bg"></div>
-      <div class="pswp__scroll-wrap">
-        <div class="pswp__container">
-          <div class="pswp__item"></div>
-          <div class="pswp__item"></div>
-          <div class="pswp__item"></div>
-        </div>
-        <div class="pswp__ui pswp__ui--hidden">
-          <div class="pswp__top-bar">
-            <div class="pswp__counter"></div>
-            <button
-              class="pswp__button pswp__button--close"
-              title="Close (Esc)"
-            ></button>
-            <button
-              class="pswp__button pswp__button--zoom"
-              title="Zoom in/out"
-            ></button>
-            <div class="pswp__preloader">
-              <div class="pswp__preloader__icn">
-                <div class="pswp__preloader__cut">
-                  <div class="pswp__preloader__donut"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div
-            class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap"
-          >
-            <div class="pswp__share-tooltip"></div>
-          </div>
-          <button
-            class="pswp__button pswp__button--arrow--left"
-            title="Previous"
-          ></button>
-          <button
-            class="pswp__button pswp__button--arrow--right"
-            title="Next"
-          ></button>
-          <div class="pswp__caption">
-            <div class="pswp__caption__center"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe.min.js"
-      defer
-    ></script>
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe-ui-default.min.js"
-      defer
-    ></script>
+    <script src="assets/js/images.js" defer></script>
     <script src="assets/js/header.js" defer></script>
     <script src="assets/js/navigation.js" defer></script>
-    <script src="assets/js/photography.js" defer></script>
+    <script src="assets/js/lightbox.js" defer></script>
   </body>
 </html>

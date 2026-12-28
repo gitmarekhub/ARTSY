@@ -88,4 +88,7 @@
   .about__media img {
     max-height: none;
   }
+  .about__socials {
+    margin-top: clamp(3rem, 10vw, 5rem);
+  }
 }

@@ -1,47 +1,36 @@
 "use strict";
-// navigation.js – mobile menu toggle
 
+// Mobilní menu
 document.addEventListener("DOMContentLoaded", () => {
   const hamburger = document.querySelector(".hamburger");
-  const mobileNav = document.getElementById("mobile-menu");
-  if (!hamburger || !mobileNav) return;
+  const menu = document.getElementById("mobile-menu");
+  if (!hamburger || !menu) return;
 
-  hamburger.addEventListener("click", () => {
-    const isOpen = mobileNav.classList.toggle("active");
-    hamburger.setAttribute("aria-expanded", String(isOpen));
-    mobileNav.setAttribute("aria-hidden", String(!isOpen));
-    document.body.style.overflow = isOpen ? "hidden" : "";
-  });
+  const closeBtn = menu.querySelector(".nav-mobile__close");
+  const page = document.querySelectorAll("#site-header, main, footer");
 
-  // Close button
-  const closeBtn = mobileNav.querySelector(".nav-mobile__close");
-  if (closeBtn) {
-    closeBtn.addEventListener("click", () => {
-      mobileNav.classList.remove("active");
-      hamburger.setAttribute("aria-expanded", "false");
-      mobileNav.setAttribute("aria-hidden", "true");
-      document.body.style.overflow = "";
+  const setOpen = (open) => {
+    menu.classList.toggle("active", open);
+    menu.setAttribute("aria-hidden", String(!open));
+    hamburger.setAttribute("aria-expanded", String(open));
+    document.body.style.overflow = open ? "hidden" : "";
+    // Stránka pod menu není dostupná klávesnicí ani čtečkou
+    page.forEach((el) => {
+      el.inert = open;
     });
-  }
+    (open ? closeBtn : hamburger).focus({ preventScroll: true });
+  };
 
-  // Close on link click
-  mobileNav.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-      mobileNav.classList.remove("active");
-      hamburger.setAttribute("aria-expanded", "false");
-      mobileNav.setAttribute("aria-hidden", "true");
-      document.body.style.overflow = "";
-    });
+  hamburger.addEventListener("click", () => setOpen(true));
+  closeBtn.addEventListener("click", () => setOpen(false));
+  menu.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => setOpen(false));
   });
-
-  // Close on Escape
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && mobileNav.classList.contains("active")) {
-      mobileNav.classList.remove("active");
-      hamburger.setAttribute("aria-expanded", "false");
-      mobileNav.setAttribute("aria-hidden", "true");
-      document.body.style.overflow = "";
-      hamburger.focus();
-    }
+    if (e.key === "Escape" && menu.classList.contains("active")) setOpen(false);
+  });
+  // Menu patří jen k úzkému oknu, při rozšíření se zavře
+  window.matchMedia("(min-width: 991px)").addEventListener("change", (e) => {
+    if (e.matches && menu.classList.contains("active")) setOpen(false);
   });
 });

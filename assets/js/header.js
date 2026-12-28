@@ -1,32 +1,21 @@
-'use strict';
+"use strict";
 
-document.addEventListener('DOMContentLoaded', () => {
-  const header = document.getElementById('site-header');
+// Hlavička: linka po odrolování, na desktopu se při rolování dolů schová
+document.addEventListener("DOMContentLoaded", () => {
+  const header = document.getElementById("site-header");
   if (!header) return;
 
-  header.classList.remove('hidden');
-
-  // Hide on scroll POUZE na desktopu
-  const isDesktop = () => window.innerWidth > 990;
-
+  const desktop = window.matchMedia("(min-width: 991px)");
   let lastY = window.scrollY;
 
-  window.addEventListener('scroll', () => {
-    const y = window.scrollY;
-
-    header.classList.toggle('scrolled', y > 10);
-
-    if (isDesktop()) {
-      if (y > lastY && y > 80) {
-        header.classList.add('hidden');
-      } else {
-        header.classList.remove('hidden');
-      }
-    } else {
-      // Na mobilu nikdy neschovávej
-      header.classList.remove('hidden');
-    }
-
-    lastY = y;
-  }, { passive: true });
+  window.addEventListener(
+    "scroll",
+    () => {
+      const y = window.scrollY;
+      header.classList.toggle("scrolled", y > 10);
+      header.classList.toggle("hidden", desktop.matches && y > lastY && y > 80);
+      lastY = y;
+    },
+    { passive: true }
+  );
 });

@@ -69,16 +69,10 @@
 }
 
 .photos__zoom {
+  height: auto;
   flex: calc(var(--r)) 1 0;
   min-width: 0;
   aspect-ratio: var(--r);
-  cursor: zoom-in;
-}
-
-.photos__zoom img {
-  display: block;
-  width: 100%;
-  height: 100%;
 }
 
 @media (max-width: 768px) {
@@ -88,18 +82,6 @@
   .photos__zoom {
     flex: none;
     width: 100%;
-  }
-}
-
-/* PhotoSwipe: bez popisku, na mobilu se listuje prstem */
-.pswp__caption {
-  display: none !important;
-}
-
-@media (max-width: 768px) {
-  .pswp__button--arrow--left,
-  .pswp__button--arrow--right {
-    display: none !important;
   }
 }
 

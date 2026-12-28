@@ -15,10 +15,10 @@
       content="Selected 3D renders with process breakdowns."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://kubazmedlova.com/renders" />
+    <meta property="og:url" content="https://www.kubazmedlova.com/renders" />
     <meta
       property="og:image"
-      content="https://kubazmedlova.com/assets/img/og_cover.webp"
+      content="https://www.kubazmedlova.com/assets/img/og_cover.webp"
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -26,18 +26,16 @@
     <meta name="twitter:title" content="Renders – Jakub Marek" />
     <meta
       name="twitter:image"
-      content="https://kubazmedlova.com/assets/img/og_cover.webp"
+      content="https://www.kubazmedlova.com/assets/img/og_cover.webp"
     />
-    <link rel="canonical" href="https://kubazmedlova.com/renders" />
+    <link rel="canonical" href="https://www.kubazmedlova.com/renders" />
     <link rel="icon" type="image/png" href="assets/img/icon.png" />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/default-skin/default-skin.min.css"
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400..800&display=swap"
     />
     <link rel="stylesheet" href="assets/css/main.css" />
     <link rel="stylesheet" href="assets/css/renders.css" />
@@ -46,17 +44,18 @@
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "name": "3D Renders",
-        "url": "https://kubazmedlova.com/renders.html",
+        "url": "https://www.kubazmedlova.com/renders",
         "author": {
           "@type": "Person",
           "name": "Jakub Marek",
-          "url": "https://kubazmedlova.com"
+          "url": "https://www.kubazmedlova.com"
         }
       }
     </script>
     <title>Renders – Jakub Marek</title>
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header id="site-header">
       <div class="header-inner">
         <a href="home.html" class="nav__logo">KUBAZMEDLOVA</a>
@@ -68,6 +67,7 @@
         </nav>
         <button
           class="hamburger"
+          type="button"
           aria-label="Open menu"
           aria-controls="mobile-menu"
           aria-expanded="false"
@@ -92,7 +92,7 @@
       aria-label="Mobile navigation"
       aria-hidden="true"
     >
-      <button class="nav-mobile__close" aria-label="Close menu">
+      <button class="nav-mobile__close" type="button" aria-label="Close menu">
         <svg
           xmlns="http://www.w3.org/2000/svg"
           width="24"
@@ -122,7 +122,8 @@
 
           <!--
             NOVÝ PROJEKT: zkopíruj poslední blok <article class="project"> a uprav:
-            název v <h2>, data-video, popisek, aria-label, img src + alt + width + height.
+            název v <h2>, data-video, popisek, aria-label, img src + alt + width + height
+            a název souboru v <source> (2x, zmenšená verze pro telefon, kterou vyrábí Vercel).
             Všechny rendery se zobrazí ve stejném poměru 7 : 10, ořez dělá CSS a zoom
             ukáže celý render. Výřez posuneš přes style="--pos: 50% 30%" na <article>
             (vodorovně svisle, výchozí je střed).
@@ -134,7 +135,6 @@
                 <button
                   class="project__process"
                   type="button"
-                  aria-pressed="false"
                   aria-label="Process of Hospital Hall"
                   data-video="assets/img/hospital_hall_gif.mp4"
                 >
@@ -142,19 +142,26 @@
                 </button>
               </div>
               <p class="project__story">Inspired by the Vinohrady hospital in Prague.</p>
-              <figure class="project__frame">
+              <figure class="project__frame" data-lightbox>
                 <button
-                  class="project__zoom"
+                  class="zoom"
                   type="button"
                   aria-label="Zoom the Hospital Hall render"
                 >
-                  <img
-                    src="assets/img/hospital_hall.webp"
-                    alt="Hospital Hall – 3D render"
-                    width="6400"
-                    height="8000"
-                    fetchpriority="high"
-                  />
+                  <picture>
+                    <source
+                      media="(max-width: 768px)"
+                      sizes="80vw"
+                      srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fhospital_hall.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fhospital_hall.webp&amp;w=1080&amp;q=75 1080w"
+                    />
+                    <img
+                      src="assets/img/hospital_hall.webp"
+                      alt="Hospital Hall – 3D render"
+                      width="6400"
+                      height="8000"
+                      fetchpriority="high"
+                    />
+                  </picture>
                 </button>
               </figure>
             </article>
@@ -165,7 +172,6 @@
                 <button
                   class="project__process"
                   type="button"
-                  aria-pressed="false"
                   aria-label="Process of Night Store"
                   data-video="assets/img/night_store_gif.mp4"
                 >
@@ -173,19 +179,26 @@
                 </button>
               </div>
               <p class="project__story">A late-night shop in Budapest, reimagined as a music shop.</p>
-              <figure class="project__frame">
+              <figure class="project__frame" data-lightbox>
                 <button
-                  class="project__zoom"
+                  class="zoom"
                   type="button"
                   aria-label="Zoom the Night Store render"
                 >
-                  <img
-                    src="assets/img/night_store.webp"
-                    alt="Night Store – 3D render"
-                    width="3500"
-                    height="5000"
-                    loading="lazy"
-                  />
+                  <picture>
+                    <source
+                      media="(max-width: 768px)"
+                      sizes="80vw"
+                      srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fnight_store.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fnight_store.webp&amp;w=1080&amp;q=75 1080w"
+                    />
+                    <img
+                      src="assets/img/night_store.webp"
+                      alt="Night Store – 3D render"
+                      width="3500"
+                      height="5000"
+                      loading="lazy"
+                    />
+                  </picture>
                 </button>
               </figure>
             </article>
@@ -196,7 +209,6 @@
                 <button
                   class="project__process"
                   type="button"
-                  aria-pressed="false"
                   aria-label="Process of Depression"
                   data-video="assets/img/depression_gif.mp4"
                 >
@@ -204,19 +216,26 @@
                 </button>
               </div>
               <p class="project__story">My old route to a Muay Thai gym on the outskirts of Prague.</p>
-              <figure class="project__frame">
+              <figure class="project__frame" data-lightbox>
                 <button
-                  class="project__zoom"
+                  class="zoom"
                   type="button"
                   aria-label="Zoom the Depression render"
                 >
-                  <img
-                    src="assets/img/depression.webp"
-                    alt="Depression – 3D render"
-                    width="3500"
-                    height="5000"
-                    loading="lazy"
-                  />
+                  <picture>
+                    <source
+                      media="(max-width: 768px)"
+                      sizes="80vw"
+                      srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fdepression.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fdepression.webp&amp;w=1080&amp;q=75 1080w"
+                    />
+                    <img
+                      src="assets/img/depression.webp"
+                      alt="Depression – 3D render"
+                      width="3500"
+                      height="5000"
+                      loading="lazy"
+                    />
+                  </picture>
                 </button>
               </figure>
             </article>
@@ -227,7 +246,6 @@
                 <button
                   class="project__process"
                   type="button"
-                  aria-pressed="false"
                   aria-label="Process of Filthy Bathroom"
                   data-video="assets/img/filthy_gif.mp4"
                 >
@@ -235,19 +253,26 @@
                 </button>
               </div>
               <p class="project__story">What flat-hunting in Prague really looked like.</p>
-              <figure class="project__frame">
+              <figure class="project__frame" data-lightbox>
                 <button
-                  class="project__zoom"
+                  class="zoom"
                   type="button"
                   aria-label="Zoom the Filthy Bathroom render"
                 >
-                  <img
-                    src="assets/img/filthy_bathroom.webp"
-                    alt="Filthy Bathroom – 3D render"
-                    width="4620"
-                    height="6037"
-                    loading="lazy"
-                  />
+                  <picture>
+                    <source
+                      media="(max-width: 768px)"
+                      sizes="80vw"
+                      srcset="/_vercel/image?url=%2Fassets%2Fimg%2Ffilthy_bathroom.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Ffilthy_bathroom.webp&amp;w=1080&amp;q=75 1080w"
+                    />
+                    <img
+                      src="assets/img/filthy_bathroom.webp"
+                      alt="Filthy Bathroom – 3D render"
+                      width="4620"
+                      height="6037"
+                      loading="lazy"
+                    />
+                  </picture>
                 </button>
               </figure>
             </article>
@@ -269,98 +294,94 @@
             </p>
           </div>
 
-          <div class="all-grid" id="renders-gallery">
-            <figure class="all-grid__item">
-              <img src="assets/img/bridge.webp" alt="Bridge" loading="lazy" />
+          <div class="thumb-grid" data-lightbox>
+            <figure class="thumb-grid__item">
+              <button class="zoom" type="button">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fbridge.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fbridge.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img src="assets/img/bridge.webp" alt="Bridge" width="6400" height="8000" loading="lazy" />
+                </picture>
+              </button>
             </figure>
-            <figure class="all-grid__item">
-              <img src="assets/img/chasm.webp" alt="Chasm" loading="lazy" />
+            <figure class="thumb-grid__item">
+              <button class="zoom" type="button">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fchasm.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fchasm.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img src="assets/img/chasm.webp" alt="Chasm" width="3840" height="1620" loading="lazy" />
+                </picture>
+              </button>
             </figure>
-            <figure class="all-grid__item">
-              <img src="assets/img/trash.webp" alt="Trash" loading="lazy" />
+            <figure class="thumb-grid__item">
+              <button class="zoom" type="button">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Ftrash.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Ftrash.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img src="assets/img/trash.webp" alt="Trash" width="2842" height="3840" loading="lazy" />
+                </picture>
+              </button>
             </figure>
-            <figure class="all-grid__item">
-              <img src="assets/img/lego.webp" alt="Lego" loading="lazy" />
+            <figure class="thumb-grid__item">
+              <button class="zoom" type="button">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Flego.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Flego.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img src="assets/img/lego.webp" alt="Lego" width="3840" height="2160" loading="lazy" />
+                </picture>
+              </button>
             </figure>
-            <figure class="all-grid__item">
-              <img src="assets/img/dune.webp" alt="Dune" loading="lazy" />
+            <figure class="thumb-grid__item">
+              <button class="zoom" type="button">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fdune.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fdune.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img src="assets/img/dune.webp" alt="Dune" width="3840" height="2160" loading="lazy" />
+                </picture>
+              </button>
             </figure>
-            <figure class="all-grid__item">
-              <img
-                src="assets/img/backroom_01.webp"
-                alt="Backroom 01"
-                loading="lazy"
-              />
+            <figure class="thumb-grid__item">
+              <button class="zoom" type="button">
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fbackroom_01.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fbackroom_01.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img src="assets/img/backroom_01.webp" alt="Backroom 01" width="1584" height="2145" loading="lazy" />
+                </picture>
+              </button>
             </figure>
           </div>
         </div>
       </section>
     </main>
 
-    <footer role="contentinfo">
+    <footer>
       <div class="container">
         <small>All Rights Reserved &copy; 2026 By – kubazmedlova</small>
       </div>
     </footer>
 
-    <!-- PhotoSwipe DOM -->
-    <div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
-      <div class="pswp__bg"></div>
-      <div class="pswp__scroll-wrap">
-        <div class="pswp__container">
-          <div class="pswp__item"></div>
-          <div class="pswp__item"></div>
-          <div class="pswp__item"></div>
-        </div>
-        <div class="pswp__ui pswp__ui--hidden">
-          <div class="pswp__top-bar">
-            <div class="pswp__counter"></div>
-            <button
-              class="pswp__button pswp__button--close"
-              title="Close (Esc)"
-            ></button>
-            <button
-              class="pswp__button pswp__button--zoom"
-              title="Zoom in/out"
-            ></button>
-            <div class="pswp__preloader">
-              <div class="pswp__preloader__icn">
-                <div class="pswp__preloader__cut">
-                  <div class="pswp__preloader__donut"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div
-            class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap"
-          >
-            <div class="pswp__share-tooltip"></div>
-          </div>
-          <button
-            class="pswp__button pswp__button--arrow--left"
-            title="Previous"
-          ></button>
-          <button
-            class="pswp__button pswp__button--arrow--right"
-            title="Next"
-          ></button>
-          <div class="pswp__caption">
-            <div class="pswp__caption__center"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe.min.js"
-      defer
-    ></script>
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe-ui-default.min.js"
-      defer
-    ></script>
+    <script src="assets/js/images.js" defer></script>
     <script src="assets/js/header.js" defer></script>
     <script src="assets/js/navigation.js" defer></script>
+    <script src="assets/js/lightbox.js" defer></script>
     <script src="assets/js/renders.js" defer></script>
   </body>
 </html>

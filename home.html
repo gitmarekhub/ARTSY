@@ -18,10 +18,10 @@
       content="3D artist based in Czech Republic."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://kubazmedlova.com/home" />
+    <meta property="og:url" content="https://www.kubazmedlova.com/" />
     <meta
       property="og:image"
-      content="https://kubazmedlova.com/assets/img/og_cover.webp"
+      content="https://www.kubazmedlova.com/assets/img/og_cover.webp"
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -32,11 +32,17 @@
     />
     <meta
       name="twitter:image"
-      content="https://kubazmedlova.com/assets/img/og_cover.webp"
+      content="https://www.kubazmedlova.com/assets/img/og_cover.webp"
     />
-    <link rel="canonical" href="https://kubazmedlova.com/home" />
+    <link rel="canonical" href="https://www.kubazmedlova.com/" />
     <link rel="icon" type="image/png" href="assets/img/icon.png" />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400..800&display=swap"
+    />
     <link rel="stylesheet" href="assets/css/main.css" />
     <link rel="stylesheet" href="assets/css/home.css" />
     <script type="application/ld+json">
@@ -44,7 +50,7 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Jakub Marek",
-        "url": "https://kubazmedlova.com",
+        "url": "https://www.kubazmedlova.com",
         "jobTitle": "3D Artist",
         "sameAs": ["https://www.instagram.com/kubazmedlova"]
       }
@@ -52,6 +58,7 @@
     <title>Jakub Marek – I make ugly things look beautiful</title>
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header id="site-header">
       <div class="header-inner">
         <a href="home.html" class="nav__logo">KUBAZMEDLOVA</a>
@@ -63,6 +70,7 @@
         </nav>
         <button
           class="hamburger"
+          type="button"
           aria-label="Open menu"
           aria-controls="mobile-menu"
           aria-expanded="false"
@@ -87,6 +95,23 @@
       aria-label="Mobile navigation"
       aria-hidden="true"
     >
+      <button class="nav-mobile__close" type="button" aria-label="Close menu">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
       <a href="home.html" aria-current="page">Home</a>
       <a href="renders.html">Renders</a>
       <a href="playground.html">Playground</a>
@@ -105,13 +130,13 @@
         <!-- TEXT – spodní třetina -->
         <div class="hero__text">
           <div class="container">
-            <p class="hero__label">I make ugly things look beautiful</p>
+            <h1 class="hero__label">I make ugly things look beautiful</h1>
           </div>
         </div>
       </div>
     </main>
 
-    <footer role="contentinfo">
+    <footer>
       <div class="container">
         <small>All Rights Reserved &copy; 2026 By – kubazmedlova</small>
       </div>

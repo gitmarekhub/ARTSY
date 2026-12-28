@@ -15,10 +15,10 @@
       content="Photography by Jakub Marek – six photo series."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://kubazmedlova.com/photography" />
+    <meta property="og:url" content="https://www.kubazmedlova.com/photography" />
     <meta
       property="og:image"
-      content="https://kubazmedlova.com/assets/img/og_cover.webp"
+      content="https://www.kubazmedlova.com/assets/img/og_cover.webp"
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -26,11 +26,17 @@
     <meta name="twitter:title" content="Photography – Jakub Marek" />
     <meta
       name="twitter:image"
-      content="https://kubazmedlova.com/assets/img/og_cover.webp"
+      content="https://www.kubazmedlova.com/assets/img/og_cover.webp"
     />
-    <link rel="canonical" href="https://kubazmedlova.com/photography" />
+    <link rel="canonical" href="https://www.kubazmedlova.com/photography" />
     <link rel="icon" type="image/png" href="assets/img/icon.png" />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400..800&display=swap"
+    />
     <link rel="stylesheet" href="assets/css/main.css" />
     <link rel="stylesheet" href="assets/css/photography.css" />
     <script type="application/ld+json">
@@ -38,17 +44,18 @@
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "name": "Photography",
-        "url": "https://kubazmedlova.com/photography",
+        "url": "https://www.kubazmedlova.com/photography",
         "author": {
           "@type": "Person",
           "name": "Jakub Marek",
-          "url": "https://kubazmedlova.com"
+          "url": "https://www.kubazmedlova.com"
         }
       }
     </script>
     <title>Photography – Jakub Marek</title>
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header id="site-header">
       <div class="header-inner">
         <a href="home.html" class="nav__logo">KUBAZMEDLOVA</a>
@@ -60,6 +67,7 @@
         </nav>
         <button
           class="hamburger"
+          type="button"
           aria-label="Open menu"
           aria-controls="mobile-menu"
           aria-expanded="false"
@@ -84,7 +92,7 @@
       aria-label="Mobile navigation"
       aria-hidden="true"
     >
-      <button class="nav-mobile__close" aria-label="Close menu">
+      <button class="nav-mobile__close" type="button" aria-label="Close menu">
         <svg
           xmlns="http://www.w3.org/2000/svg"
           width="24"
@@ -114,73 +122,120 @@
           <ul class="themes">
             <li>
               <a class="theme" href="photography-nafplio.html">
-                <img
-                  class="theme__cover"
-                  src="assets/img/photography/nafplio-06.webp"
-                  alt=""
-                  width="2048"
-                  height="1356"
-                />
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fnafplio-06.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fnafplio-06.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    class="theme__cover"
+                    src="assets/img/photography/nafplio-06.webp"
+                    alt=""
+                    width="2048"
+                    height="1356"
+                    fetchpriority="high"
+                  />
+                </picture>
                 <span class="theme__name">Greece - Nafplio</span>
               </a>
             </li>
             <li>
               <a class="theme" href="photography-no-hotel-trip.html">
-                <img
-                  class="theme__cover"
-                  src="assets/img/photography/no-hotel-trip-01.webp"
-                  alt=""
-                  width="2048"
-                  height="1001"
-                />
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fno-hotel-trip-01.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fno-hotel-trip-01.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    class="theme__cover"
+                    src="assets/img/photography/no-hotel-trip-01.webp"
+                    alt=""
+                    width="2048"
+                    height="1001"
+                  />
+                </picture>
                 <span class="theme__name">No Hotel Trip</span>
               </a>
             </li>
             <li>
               <a class="theme" href="photography-witch.html">
-                <img
-                  class="theme__cover"
-                  src="assets/img/photography/witch-03.webp"
-                  alt=""
-                  width="1200"
-                  height="1812"
-                />
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fwitch-03.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fwitch-03.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    class="theme__cover"
+                    src="assets/img/photography/witch-03.webp"
+                    alt=""
+                    width="1200"
+                    height="1812"
+                    loading="lazy"
+                  />
+                </picture>
                 <span class="theme__name">Witch</span>
               </a>
             </li>
             <li>
               <a class="theme" href="photography-santorini.html">
-                <img
-                  class="theme__cover"
-                  src="assets/img/photography/santorini-08.webp"
-                  alt=""
-                  width="2048"
-                  height="1152"
-                />
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-08.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fsantorini-08.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    class="theme__cover"
+                    src="assets/img/photography/santorini-08.webp"
+                    alt=""
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
                 <span class="theme__name">Greece - Santorini</span>
               </a>
             </li>
             <li>
               <a class="theme" href="photography-purple-night.html">
-                <img
-                  class="theme__cover"
-                  src="assets/img/photography/purple-night-06.webp"
-                  alt=""
-                  width="2048"
-                  height="1152"
-                />
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-06.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fpurple-night-06.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    class="theme__cover"
+                    src="assets/img/photography/purple-night-06.webp"
+                    alt=""
+                    width="2048"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
                 <span class="theme__name">Purple Night</span>
               </a>
             </li>
             <li>
               <a class="theme" href="photography-neon.html">
-                <img
-                  class="theme__cover"
-                  src="assets/img/photography/neon-08.webp"
-                  alt=""
-                  width="2048"
-                  height="1356"
-                />
+                <picture>
+                  <source
+                    media="(max-width: 768px)"
+                    sizes="80vw"
+                    srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fneon-08.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fassets%2Fimg%2Fphotography%2Fneon-08.webp&amp;w=1080&amp;q=75 1080w"
+                  />
+                  <img
+                    class="theme__cover"
+                    src="assets/img/photography/neon-08.webp"
+                    alt=""
+                    width="2048"
+                    height="1356"
+                    loading="lazy"
+                  />
+                </picture>
                 <span class="theme__name">Neon Girl</span>
               </a>
             </li>
@@ -189,12 +244,13 @@
       </section>
     </main>
 
-    <footer role="contentinfo">
+    <footer>
       <div class="container">
         <small>All Rights Reserved &copy; 2026 By – kubazmedlova</small>
       </div>
     </footer>
 
+    <script src="assets/js/images.js" defer></script>
     <script src="assets/js/header.js" defer></script>
     <script src="assets/js/navigation.js" defer></script>
   </body>
